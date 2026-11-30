@@ -1,0 +1,104 @@
+# Academic Guest Lecturer Preparation Notes
+
+## 1. Teaching Assignment
+
+**Role:** Guest Lecturer  
+**University:** [University Name], Bali, Indonesia  
+**Teaching format:** Online  
+**Teaching language:** English  
+**Academic background:** Ph.D., Okayama University, Japan  
+**Teaching period:** Sessions 10–14
+
+### Subjects and responsibilities
+
+| Subject | Sessions | Duration per session | Total |
+|---|---:|---:|---:|
+| Database Systems | 10–14 (5 sessions) | 2.5 hours | 12.5 hours |
+| Artificial Intelligence | 10–14 (5 sessions) | 2.5 hours | 12.5 hours |
+| **Total** | **10 sessions** | | **25 hours** |
+
+The 25 hours are planned teaching hours, subject to completion and confirmation by the university.
+
+## 2. Immediate Teaching Preparation
+
+### Database Systems — This Week
+- Obtain the Indonesian curriculum.
+- Translate it into academic English.
+- Review the learning objectives.
+- Prepare five session plans (sessions 10–14).
+- Prepare PowerPoint slides.
+- Prepare practical SQL exercises.
+- Prepare student assignments and review questions.
+
+### Artificial Intelligence — Next Week
+- Translate and review the Indonesian curriculum.
+- Prepare five session plans (sessions 10–14).
+- Prepare AI lecture slides.
+- Prepare practical examples and student activities.
+- Prepare assignments and review questions.
+
+## 3. University Guest Lecturer Profile
+
+Ask the university to register the following information:
+
+- Full name (as shown on passport)
+- Academic qualification: Ph.D., Okayama University, Japan
+- Current professional position and employer
+- Academic role: Guest Lecturer
+- Teaching subjects: Database Systems and Artificial Intelligence
+- Teaching language: English
+- Teaching format: Online
+- Teaching period
+- University email/contact information, if authorised
+
+Use the Okayama University alumni email only if its continued use is officially permitted. Do not describe yourself as a current student or employee.
+
+## 4. Official Documents to Request
+
+1. Guest Lecturer Appointment Letter
+2. Guest Lecturer Certificate
+3. Teaching Experience Confirmation Letter
+4. Teaching Schedule
+5. Student Attendance Confirmation
+6. Student Feedback, if available
+
+The final teaching confirmation should state the actual completed sessions and actual teaching hours. It should accurately identify the activity as voluntary and unpaid.
+
+## 5. Academic Portfolio Folder Structure
+
+Academic_Portfolio/
+- 01_Academic_Profile
+- 02_CV_and_Qualifications
+- 03_Guest_Lecturer_Appointment
+- 04_Database_Systems
+- 05_Artificial_Intelligence
+- 06_Teaching_Records
+- 07_Student_Feedback
+- 08_Certificates_and_Recommendations
+
+## 6. Future Academic Career Goals
+
+Build evidence of:
+- University teaching experience
+- English-language teaching
+- Curriculum translation and development
+- Lecture preparation
+- Practical student instruction
+- International academic collaboration
+- Student feedback and teaching improvement
+
+Potential future academic fields:
+- Software Engineering
+- Database Systems
+- Artificial Intelligence
+- Information Systems
+- Smart Manufacturing
+- Industrial Automation
+
+## 7. Important Reminders
+
+- Check the university's permission to use its database and email affiliation.
+- Confirm that your employer permits the outside activity.
+- Confirm the immigration position for this recurring unpaid teaching arrangement before starting.
+- Keep copies of all lecture materials and official records.
+- Do not claim teaching hours before completing the sessions.
