@@ -1,0 +1,60 @@
+📘 AI-Driven Development: One-Page Cheat Sheet
+
+仕様駆動AI開発 | Specification-Driven AI Development
+
+Project: WCS汎用システム
+Stack: Vue + Flask + MySQL
+AI Developer: GitHub Copilot
+
+🎯 Main Goal
+You define WHAT and WHY. AI implements HOW. You verify the result.
+
+🔄 The 8 Steps to Memorize
+Step    Phase	        Key Question	                        Output
+①	  Understand	    What happens in the business?	        Business workflow
+②	  Specify	        What must the system do?	            Functional specification
+③	  Design	        How should the system be structured?	API, DB, architecture
+④	  Instruct	        What should AI build?	                AI task instructions
+⑤	  Build	            Can AI implement it?	                Vue + Flask code
+⑥	  Test	            Does it work correctly?	                Automated test results
+⑦	  Review	        Does it match the specification?	    Approved changes
+⑧	  Deliver	        Is it ready to merge?	                Pull request and release
+
+Remember: Understand → Specify → Design → Instruct → Build → Test → Review → Deliver
+
+👨‍💻 Responsibilities
+YOU: Architect & Business Owner	 AI: Developer & Tester
+Define business requirements	 Propose implementation
+Approve business rules	         Write Vue and Flask
+Approve API and DB design	     Implement SQL repositories
+Make technical decisions	     Generate and run tests
+Review and approve changes	     Fix defects and report results
+
+📄 Four Essential Documents
+業務フロー: What happens in the factory?
+機能仕様書: What must WCS do, including errors?
+システム設計書: How do APIs, database, and modules work?
+AI開発指示書: What exactly should AI implement and test?
+
+🏭 WCS Example: 部品供給管理
+Understand: Assembly line requests a part.
+Specify: WCS checks inventory and creates a task.
+Design: Define Flask API, MySQL data, RMS/RCS interface.
+Instruct: Give Copilot the approved specification.
+Build: AI implements the functionality.
+Test: AI tests normal, duplicate, and failure scenarios.
+Review: You verify business rules and code changes.
+Deliver: Approve and merge the pull request.
+
+⭐ Five Golden Rules
+Specification before code.
+AI must not invent business rules.
+Approve architecture before implementation.
+Test against acceptance criteria, not assumptions.
+Never let AI independently control live factory equipment.
+
+🧠 Most Important Formula
+Business Knowledge + Clear Specifications + Architecture Decisions + AI Implementation + Verification = Effective AI-Driven Development
+
+First lesson: Business Workflow (業務フローの整理)
+Our learning objective is to make you capable of directing AI to develop your WCS, one approved feature at a time.
